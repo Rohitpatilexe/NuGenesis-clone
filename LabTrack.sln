@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LabTrack", "LabTrack.csproj", "{6E99C5F9-16AB-4C8A-841C-745DDDA64CAD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Models", "Models", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		experiment.cs = experiment.cs
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Data", "Data", "{B5EA2E72-7F56-4C9C-AE47-8E8F77153A7F}"
+	ProjectSection(SolutionItems) = preProject
+		ExperimentRepository.cs = ExperimentRepository.cs
+		IExperimentRepository.cs = IExperimentRepository.cs
+		LabContext.cs = LabContext.cs
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{BD0B7BCC-F156-4DE8-9311-0E3A91BC6278}"
+	ProjectSection(SolutionItems) = preProject
+		ExperimentManager.cs = ExperimentManager.cs
+		RiskAlertArgs.cs = RiskAlertArgs.cs
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6E99C5F9-16AB-4C8A-841C-745DDDA64CAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E99C5F9-16AB-4C8A-841C-745DDDA64CAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E99C5F9-16AB-4C8A-841C-745DDDA64CAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E99C5F9-16AB-4C8A-841C-745DDDA64CAD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C6580CD8-730F-4051-854B-679A4B9D5D1D}
+	EndGlobalSection
+EndGlobal
